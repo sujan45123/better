@@ -1,7 +1,13 @@
 Hello Git
 <<<<<<< HEAD
+<<<<<<< HEAD
 This is feature branch update
 =======
 hello Bit
 >>>>>>> 0538cc563970551616f6a2a2f9c2829c58969c22
 New feature added
+=======
+hello Bit
+Hello Kit
+>>>>>>> 97d2e73afa9b25ee0a0192fd8e99edfe74235f81
+Feature 2 added from new branch
